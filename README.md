@@ -1,36 +1,83 @@
-# 👋 Olá, eu sou o Eduardo!
+<div align="center">
 
-💡 "Sempre buscando evoluir um pouco todos os dias através da tecnologia."
+# 👋 Hey, I'm Eduardo
 
-🎓 Estudante de Análise e Desenvolvimento de Sistemas  
-🔧 Técnico em Mecatrônica  
-📊 Focado em Análise de Dados, Automação e Desenvolvimento  
+### Software Engineering • Python • Backend • Data • AI
 
----
+**Building software, exploring data, and turning ideas into real-world solutions.**
 
-## 🚀 Tecnologias e Estudos
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=database&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<br>
 
----
-
-## 💼 Experiência
-Atuação no ambiente industrial com foco em organização de processos e controle de dados, utilizando Excel para análise e apoio na tomada de decisão.
-
----
-
-## 🧠 Sobre mim
-Meu interesse por tecnologia surgiu ao perceber como a lógica e a automação podem resolver problemas reais, tanto para o mundo quanto para pessoas especiais para mim. Desde então, venho estudando programação e análise de dados com foco em evolução constante e aplicação prática.
-
----
-
-## 📊 Estatísticas
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=eduduardo-dev&show_icons=true&theme=tokyonight)
-
----
-
-## 📫 Contato
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-gomes-6a999a3a2)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardo.gomeng@gmail.com)
+
+</div>
+
+---
+
+## 🧠 About Me
+
+I'm a student of **Analysis and Systems Development (ADS)**, with a technical background in **Mechatronics from ETEC Lauro Gomes**.
+
+My journey into technology combines programming, problem solving, data and automation. Alongside my academic background, I continuously expand my knowledge through external courses, practical projects and independent study.
+
+My current journey is centered around **Python, SQL, algorithms and Git**, while I explore **backend development, APIs, databases, Docker, JavaScript and AI**.
+
+> **I don't just want to learn technologies — I want to understand how they work together to solve real problems.**
+
+---
+
+## ⚙️ Tech Stack
+
+### 🧠 Core
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=python,git,github,mysql" />
+
+</div>
+
+**Python · SQL · Git · GitHub · Logic & Algorithms**
+
+### 🔭 Exploring
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=fastapi,docker,html,css,js" />
+
+</div>
+
+**Backend Development · APIs · Databases · Docker · JavaScript · AI**
+
+### 📊 Data & Tools
+
+<div align="left">
+
+<img src="https://skillicons.dev/icons?i=postgres" />
+
+</div>
+
+**Data Analysis · Excel · Power BI**
+
+---
+
+## 📚 Learning & Development
+
+My learning journey combines **formal education, specialized courses and hands-on practice**.
+
+```text
+ADS
+│
+├── Programming & Software Development
+├── Databases & Data
+└── Systems & Technology
+
+External Learning
+│
+├── Python
+├── Logic & Algorithms
+├── Git & GitHub
+└── Backend / APIs / AI
+
+Practical Development
+│
+└── Building projects to apply what I learn
